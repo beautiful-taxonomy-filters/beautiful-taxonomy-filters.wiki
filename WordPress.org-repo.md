@@ -1,0 +1,1 @@
+[Beautiful Taxonomy Filters](https://wordpress.org/plugins/beautiful-taxonomy-filters/)
